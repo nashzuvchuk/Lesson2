@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: serif;
+  background-color: #f4f4f4;
+  color: #222;
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  background: #3498db;
+  padding: 20px 0;
+}
+.header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header .logo {
+  color: #ffffff;
+  font-size: 28px;
+}
+.header .nav {
+  display: flex;
+  gap: 25px;
+}
+.header .nav a {
+  color: #ffffff;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+.header .nav a:hover {
+  opacity: 0.7;
+}
+
+.hero {
+  padding: 100px 0;
+  text-align: center;
+  background: linear-gradient(135deg, #3498db, #6dd5fa);
+}
+.hero h2 {
+  font-size: 46px;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+.hero p {
+  color: #ffffff;
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.cards {
+  padding: 70px 0;
+}
+.cards .container {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+.cards .container .card {
+  flex: 1 1 300px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+.cards .container .card:hover {
+  transform: translateY(-6px);
+}
+.cards .container .card h3 {
+  margin-bottom: 15px;
+  color: #3498db;
+}
+.cards .container .card p {
+  color: #555;
+}
+.cards .container .card .card-btn {
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  border: 1px solid #3498db;
+}
+.cards .container .flip-card {
+  width: 300px;
+  height: 200px;
+  perspective: 1000px;
+}
+.cards .container .flip-card__inner {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transition: transform 0.8s ease-in-out;
+  transform-style: preserve-3d;
+  transition: 0.5s ease-in 0.5s;
+}
+.cards .container .flip-card:hover {
+  transform: scale(1.05);
+}
+.cards .container .flip-card:hover .flip-card__inner {
+  transform: rotateY(180deg);
+}
+.cards .container .flip-card__front, .cards .container .flip-card__back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.cards .container .flip-card__front {
+  background-color: #eee;
+}
+.cards .container .flip-card__front img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.cards .container .flip-card__back {
+  background-color: #222;
+  transform: rotateY(180deg);
+  padding: 20px;
+  text-align: center;
+}
+.cards .container .flip-card__back h3 {
+  color: #3498db;
+  margin-bottom: 10px;
+}
+
+/*# sourceMappingURL=style.css.map */
